@@ -38,9 +38,9 @@ module.exports = function (app) {
       }
     })
 
-    // ======================
+    // =======================
     //          POST
-    // ======================
+    // =======================
     .post(async function (req, res) {
       let project = req.params.project;
       let { issue_title, issue_text, created_by, assigned_to, status_text } =
